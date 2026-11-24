@@ -10,7 +10,7 @@ All of the assets can be pulled through the following composer repository:
 ## Installation
 
 There are two possible installation methods to leverage the
-[WxT Library][wxt_library] module in Drupal 8:
+[WxT Library][wxt_library] module in Drupal:
 
 - *distribution (recommended)*
 - *standalone*
